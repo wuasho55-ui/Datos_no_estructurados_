@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datos No Estructurados</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #020617, #0f172a, #020617);
+      background-size: 300% 300%;
+      animation: bg 12s ease infinite;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    @keyframes bg {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      padding: 20px 40px;
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #cbd5f5;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 80px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #7dd3fc;
+    }
+
+    section h3 {
+      color: #bae6fd;
+      margin-top: 40px;
+    }
+
+    .intro {
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .intro p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.07);
+      padding: 25px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.12);
+    }
+
+    ul {
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.4);
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Datos No Estructurados</h1>
+  <nav>
+    <a href="#definicion">Definición</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#procesamiento">Procesamiento</a>
+    <a href="#aplicaciones">Aplicaciones</a>
+  </nav>
+</header>
+
+<section class="intro">
+  <h2>¿Qué son los Datos No Estructurados?</h2>
+  <p>
+    Los datos no estructurados constituyen uno de los mayores desafíos actuales
+    en la Estadística, la Ciencia de Datos y la Ingeniería de la Información.
+    Representan información que no sigue un esquema rígido o tabular, lo que
+    dificulta su almacenamiento, análisis y modelado mediante técnicas tradicionales.
+  </p>
+</section>
+
+<section id="definicion">
+  <h2>Definición Conceptual</h2>
+  <p>
+    Se denominan <strong>datos no estructurados</strong> a aquellos datos que no
+    se organizan en filas y columnas, ni responden a un modelo relacional clásico.
+    Estos datos suelen encontrarse en formatos libres y heterogéneos.
+  </p>
+
+  <p>
+    A diferencia de los datos estructurados, los datos no estructurados requieren
+    procesos adicionales de transformación y extracción de características antes
+    de ser analizados estadísticamente.
+  </p>
+</section>
+
+<section id="tipos">
+  <h2>Tipos de Datos No Estructurados</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Texto</h3>
+      <ul>
+        <li>Correos electrónicos</li>
+        <li>Publicaciones en redes sociales</li>
+        <li>Documentos PDF y Word</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Imágenes</h3>
+      <ul>
+        <li>Fotografías digitales</li>
+        <li>Imágenes médicas</li>
+        <li>Reconocimiento facial</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Audio</h3>
+      <ul>
+        <li>Grabaciones de voz</li>
+        <li>Podcasts</li>
+        <li>Asistentes virtuales</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Video</h3>
+      <ul>
+        <li>Videos de vigilancia</li>
+        <li>Contenido multimedia</li>
+        <li>Streaming</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="procesamiento">
+  <h2>Procesamiento de Datos No Estructurados</h2>
+
+  <p>
+    El análisis de datos no estructurados implica un flujo de trabajo más complejo
+    que el análisis tradicional:
+  </p>
+
+  <ul>
+    <li>Recolección y almacenamiento (Data Lakes)</li>
+    <li>Limpieza y preprocesamiento</li>
+    <li>Extracción de características</li>
+    <li>Modelado estadístico o aprendizaje automático</li>
+    <li>Interpretación de resultados</li>
+  </ul>
+
+  <p>
+    Tecnologías comunes incluyen NLP (Procesamiento de Lenguaje Natural),
+    Visión Computacional y modelos de Deep Learning.
+  </p>
+</section>
+
+<section id="aplicaciones">
+  <h2>Aplicaciones Prácticas</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Análisis de Opinión</h3>
+      <p>Evaluación de sentimientos en redes sociales y encuestas abiertas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Salud</h3>
+      <p>Análisis de imágenes médicas y notas clínicas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Seguridad</h3>
+      <p>Reconocimiento facial y análisis de video.</p>
+    </div>
+
+    <div class="card">
+      <h3>Negocios</h3>
+      <p>Detección de patrones de consumo y comportamiento del cliente.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 — Introducción a los Datos No Estructurados  
+  <br>
+  Estadística · Ciencia de Datos · Análisis Avanzado
+</footer>
+
+</body>
+</html>
